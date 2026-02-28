@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/bupry_splash_bg" />
+    <item>
+        <bitmap
+            android:src="@mipmap/ic_splash_foreground_bupry"
+            android:gravity="center"
+            android:mipMap="true" />
+    </item>
+</layer-list>
